@@ -1,13 +1,13 @@
-// Navbar.jsx
 import React, { useState } from "react";
+import "@fontsource/orbitron"; // default weight 400
+import "@fontsource/orbitron/700.css"; // bold weight
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-20 flex items-center justify-between px-6 h-26 shadow-sm">
+    <nav className="fixed top-0 left-0 w-full z-20 flex items-center justify-between px-6 h-26 shadow-sm" style={{ fontFamily: "Orbitron, sans-serif" }}>
       {/* Brand */}
       <div className="text-white font-bold text-2xl">CarBrand</div>
 
@@ -19,14 +19,9 @@ export default function Navbar() {
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg"
           >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth="2"
-              d="M4 6h16M4 12h16M4 18h16"
-            />
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"
+              d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
       </div>
